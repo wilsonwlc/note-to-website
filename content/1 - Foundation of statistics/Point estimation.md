@@ -6,7 +6,7 @@
 ### Property
 #### Point estimator
 - [[Bias|Unbiased]]
-- [[Efficiency|Efficient]]
+- [[Efficient|Efficient]]
 - [[Consistency|Consistent]]
 ### Practice
 - The point estimator is a function of the [[Random sample|random sample]]. It depends on the sample size, $n$. Sometime, it is denoted as $\hat{\theta}_{n}$
