@@ -12,3 +12,9 @@
 			- Individual matching with an exception: matched set are large or the matching was broad enough that sets can be collapsed into a few categories, such as age bands and sex
 			- Frequency matching
 		- *Reason:* It works when there are few, large strata, so the nuisance parameters are not a problem
+### Interpretation
+- Cases are sampled based on disease status, and controls are sampled from non-cases conditional on the matching variables of the cases
+- Conditional on the matching variables and disease status, selection into the study is independent of the exposure of interest 
+- The matching procedure should be applied consistently to all eligible individuals 
+- In [[Individual matching|individually]] matched studies, the aim is to match every case. Cases for which no suitable control is found are typically excluded from the matched analysis, which reduces statistical power. If these cases differ systematically from the matched cases, their exclusion can introduce selection bias and limit generalisability, so the number of unmatched cases and how they differ from matched cases should be reported and examined 
+- In [[Individual matching|individually]] matched studies, the number of controls per case may vary (e.g., when fewer than the intended number of suitable controls are available), and this can be handled with conditional logistic regression, provided the variation is unrelated to exposure
