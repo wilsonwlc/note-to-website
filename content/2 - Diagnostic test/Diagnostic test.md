@@ -13,7 +13,7 @@ The relationship between diagnostic test result and the occurrence of disease is
 ### Metric
 To describe its accuracy or performance,
 - [[Sensitivity]] and [[Specificity]]
-- [[Likelihood Ratio]]
+- [[Diagnostic Likelihood Ratio]]
 ### Type
 - [[Golden standard]]: the most accurate diagnostic test
 ### Example

@@ -12,13 +12,13 @@ $$
 \begin{align*} \text{Positive post-test odds} &= \frac{\mathrm{Pr}(Present|Positive)}{\mathrm{Pr}(Absent|Positive)} \\ &= \frac{\frac{LR^{+} p_{v}}{LR^{+}p_{v}+(1-p_{v})}}{1- \frac{LR^{+} p_{v}}{LR^{+}p_{v}+(1-p_{v})}} \\ &= \frac{p_{v}}{1-p_{v}} LR^{+} \end{align*}
 $$
 - $\mathrm{Pr}(Present|Positive)$ is [[Predicative value#Positive predictive value (PPV)|Positive Predictive Value (PPV)]]
-- $LR^{+}$ is the [[Likelihood Ratio|Likelihood Ratio]]
+- $LR^{+}$ is the [[Diagnostic Likelihood Ratio|Diagnostic Likelihood Ratio]]
 ##### Negative post-test odds
 $$
 \begin{align*} \text{Negative post-test odds} &= \frac{\mathrm{Pr}(Present|Negative)}{\mathrm{Pr}(Absent|Negative)} \\ &= \frac{1-\frac{1-p_{v}}{(1-p_{v})+LR^{-}p_{v}}}{\frac{1-p_{v}}{(1-p_{v})+LR^{-}p_{v}}} \\ &= \frac{p_{v}}{1-p_{v}}LR^{-} \end{align*}
 $$
 - $\mathrm{Pr}(Absent|Negative)$ is [[Predicative value#Negative predictive value (NPV)|Negative Predictive Value (NPV)]]
-- $LR^{-}$ is the [[Likelihood Ratio|Likelihood Ratio]]
+- $LR^{-}$ is the [[Diagnostic Likelihood Ratio|Diagnostic Likelihood Ratio]]
 ### Interpretation
 - Pre-test odds is the **odds** corresponding to the [[Prevalence|prevalence]]
 - Positive Predictive Value (PPV) is 
